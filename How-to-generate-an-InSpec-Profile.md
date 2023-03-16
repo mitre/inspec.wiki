@@ -46,7 +46,7 @@ Neither the name of The MITRE Corporation nor the names of its contributors may 
 
 MITRE’s licensed products incorporate third-party materials that are subject to open source or free software licenses (“Open Source Materials”). The Open Source Materials are as follows:
 
-DISA STIGs. Please visit https://public.cyber.mil/stigs/ for full terms of use.
+DISA STIGs. Please visit [Security Technical Implementation Guides (STIGs)](https://public.cyber.mil/stigs/) for full terms of use.
 
 The Open Source Materials are licensed under the terms of the applicable third-party licenses that accompany the Open Source Materials. MITRE’s license does not limit a licensee’s rights under the terms of the Open Source Materials license. MITRE’s license also does not grant licensee rights to the Open Source Materials that supersede the terms and conditions of the Open Source Materials license.
 
