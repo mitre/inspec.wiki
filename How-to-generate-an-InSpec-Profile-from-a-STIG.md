@@ -1,3 +1,8 @@
+---
+> [!CAUTION]
+># The latest process for generating InsPec profiles is documented in [How to generate InSpec Profile Structures](https://github.com/mitre/saf/wiki/How-to-generate-InSpec-Profile-Structures)
+---
+
 The instructions contained here are applicable for generating the base of an InSpec profile from a DISA Security Technical Implementation Guide (STIG) expressed in XCCDF XML format. STIGs in XCCDF XML format are available for download from [DISA's public website](https://public.cyber.mil/stigs/).
 
 1.	Download the STIG files for the component for which you are making a profile from DISA's [STIG Document Library](https://public.cyber.mil/stigs/downloads/)
